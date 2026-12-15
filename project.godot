@@ -1,5 +1,10 @@
 ; Engine configuration file.
-; It's best edited using the editor UI and not directly.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
 
 config_version=5
 
@@ -9,6 +14,13 @@ config/name="天命：九州速战"
 run/main_scene="res://main.tscn"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 
+[autoload]
+
+InputHelper="*res://addons/input_helper/input_helper.gd"
+Juicee="*res://addons/juicee/core/juicee.gd"
+SoundManager="*res://addons/sound_manager/sound_manager.gd"
+BetterTerrain="*res://addons/better-terrain/BetterTerrain.gd"
+
 [display]
 
 window/size/viewport_width=1280
@@ -16,6 +28,14 @@ window/size/viewport_height=720
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 window/handheld/orientation="landscape"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/cohors/plugin.cfg", "res://addons/AsepriteWizard/plugin.cfg", "res://addons/beehave/plugin.cfg", "res://addons/better-terrain/plugin.cfg", "res://addons/dialogue_manager/plugin.cfg", "res://addons/gdUnit4/plugin.cfg", "res://addons/godot_resource_groups/plugin.cfg", "res://addons/godot_state_charts/plugin.cfg", "res://addons/goutte.animated_shape_2d/plugin.cfg", "res://addons/gut/plugin.cfg", "res://addons/health_hitbox_hurtbox/plugin.cfg", "res://addons/input_helper/plugin.cfg", "res://addons/juicee/plugin.cfg", "res://addons/ldtk-importer/plugin.cfg", "res://addons/phantom_camera/plugin.cfg", "res://addons/sound_manager/plugin.cfg")
+
+[godot_resource_groups]
+
+auto_rebuild=true
 
 [rendering]
 
