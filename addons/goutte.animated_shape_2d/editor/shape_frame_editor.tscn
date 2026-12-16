@@ -1,0 +1,205 @@
+[gd_scene format=3 uid="uid://c6fdijn2r2lcs"]
+
+[ext_resource type="Script" uid="uid://bxud4o0kjw57h" path="res://addons/goutte.animated_shape_2d/editor/shape_frame_editor.gd" id="1_pmp4u"]
+[ext_resource type="Texture2D" uid="uid://blhhxp5ut57cy" path="res://addons/goutte.animated_shape_2d/editor/icons/link.png" id="2_3bsnw"]
+[ext_resource type="Texture2D" uid="uid://b46dofcgfc0ls" path="res://addons/goutte.animated_shape_2d/editor/icons/remove.png" id="3_bm3kb"]
+[ext_resource type="Texture2D" uid="uid://xv33a3uo18c6" path="res://addons/goutte.animated_shape_2d/editor/icons/new.png" id="3_j1q7m"]
+[ext_resource type="Texture2D" uid="uid://s8m3y87jt5ch" path="res://addons/goutte.animated_shape_2d/editor/icons/copy.png" id="4_tt4qt"]
+[ext_resource type="Texture2D" uid="uid://gioorbvs5ujr" path="res://addons/goutte.animated_shape_2d/editor/icons/edit.png" id="5_q0gfy"]
+[ext_resource type="Texture2D" uid="uid://djpyjux0towne" path="res://addons/goutte.animated_shape_2d/editor/icons/paste.png" id="5_tdv8b"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ahkyv"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+corner_detail = 3
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_qm6te"]
+size = Vector2(256, 256)
+
+[node name="ShapeFrameEditor" type="MarginContainer" unique_id=1065226662 node_paths=PackedStringArray("sprite_button")]
+auto_translate_mode = 2
+light_mask = 0
+offset_right = 72.0
+offset_bottom = 72.0
+localize_numeral_system = false
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 4
+script = ExtResource("1_pmp4u")
+sprite_button = NodePath("VBoxContainer/MarginContainer/SpriteButton")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=85018383]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer" unique_id=341457062]
+layout_mode = 2
+
+[node name="SpriteButton" type="Button" parent="VBoxContainer/MarginContainer" unique_id=898093151]
+unique_name_in_owner = true
+editor_description = "Button Group is set procedurally because setting it here did not work as expected."
+clip_contents = true
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ahkyv")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_ahkyv")
+toggle_mode = true
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/MarginContainer/SpriteButton" unique_id=618157004]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 3
+theme_override_constants/margin_top = 3
+theme_override_constants/margin_right = 3
+theme_override_constants/margin_bottom = 3
+
+[node name="BackgroundColor" type="ColorRect" parent="VBoxContainer/MarginContainer/SpriteButton/MarginContainer" unique_id=1688482779]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.341176, 0.341176, 0.341176, 1)
+
+[node name="SpriteFrameTexture" type="TextureRect" parent="VBoxContainer/MarginContainer" unique_id=623627498]
+unique_name_in_owner = true
+auto_translate_mode = 2
+light_mask = 0
+texture_filter = 1
+layout_mode = 2
+localize_numeral_system = false
+mouse_filter = 2
+texture = SubResource("PlaceholderTexture2D_qm6te")
+stretch_mode = 5
+
+[node name="ZoomAdjuster" type="Node2D" parent="VBoxContainer/MarginContainer/SpriteFrameTexture" unique_id=334596400]
+unique_name_in_owner = true
+
+[node name="Origin" type="Marker2D" parent="VBoxContainer/MarginContainer/SpriteFrameTexture/ZoomAdjuster" unique_id=194202488]
+unique_name_in_owner = true
+gizmo_extents = 6.0
+
+[node name="ShapeHolder" type="CollisionShape2D" parent="VBoxContainer/MarginContainer/SpriteFrameTexture/ZoomAdjuster/Origin" unique_id=1101123991]
+unique_name_in_owner = true
+editor_description = "The configuration warnings are expected and can't be suppressed, AFAIK."
+
+[node name="Control" type="Control" parent="VBoxContainer/MarginContainer" unique_id=416177632]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="LinkMarker" type="TextureRect" parent="VBoxContainer/MarginContainer/Control" unique_id=284922173]
+unique_name_in_owner = true
+visible = false
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_top = 4.0
+offset_right = -4.0
+grow_horizontal = 0
+tooltip_text = "All the frames marked with this icon are linked together ;
+that is, if you change one, they will all change.
+To paste without linking, maintain CTRL when pressing the Paste button,
+and it will make a deep copy instead of a shallow (linked) one."
+texture = ExtResource("2_3bsnw")
+metadata/_edit_lock_ = true
+
+[node name="LinkMarkerOutline" type="TextureRect" parent="VBoxContainer/MarginContainer/Control/LinkMarker" unique_id=1984833196]
+self_modulate = Color(0, 0, 0, 1)
+show_behind_parent = true
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -16.0
+offset_bottom = 16.0
+grow_horizontal = 0
+offset_transform_enabled = true
+offset_transform_scale = Vector2(1.3, 1.3)
+tooltip_text = "All the frames marked with this icon are linked together ;
+that is, if you change one, they will all change.
+To paste without linking, maintain CTRL when pressing the Paste button,
+and it will make a deep copy instead of a shallow (linked) one."
+texture = ExtResource("2_3bsnw")
+metadata/_edit_lock_ = true
+
+[node name="ActionsContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=745853578]
+layout_mode = 2
+alignment = 1
+
+[node name="CreateButton" type="Button" parent="VBoxContainer/ActionsContainer" unique_id=848504548]
+unique_name_in_owner = true
+texture_filter = 1
+texture_repeat = 1
+layout_mode = 2
+tooltip_text = "Create a custom collision shape configuration (ShapeFrame2D) for this frame.  It will appear in the Inspector."
+focus_mode = 0
+mouse_default_cursor_shape = 2
+icon = ExtResource("3_j1q7m")
+flat = true
+icon_alignment = 1
+
+[node name="EditButton" type="Button" parent="VBoxContainer/ActionsContainer" unique_id=126515516]
+unique_name_in_owner = true
+visible = false
+texture_filter = 1
+texture_repeat = 1
+layout_mode = 2
+tooltip_text = "Edit the ShapeFrame2D in the inspector."
+focus_mode = 0
+mouse_default_cursor_shape = 2
+icon = ExtResource("5_q0gfy")
+flat = true
+icon_alignment = 1
+
+[node name="CopyButton" type="Button" parent="VBoxContainer/ActionsContainer" unique_id=851158633]
+unique_name_in_owner = true
+texture_filter = 1
+texture_repeat = 1
+layout_mode = 2
+tooltip_text = "Copy the collision shape customization of this frame into the clipboard."
+focus_mode = 0
+mouse_default_cursor_shape = 2
+icon = ExtResource("4_tt4qt")
+flat = true
+icon_alignment = 1
+
+[node name="PasteButton" type="Button" parent="VBoxContainer/ActionsContainer" unique_id=44881337]
+unique_name_in_owner = true
+texture_filter = 1
+texture_repeat = 1
+layout_mode = 2
+tooltip_text = "Paste the copied collision shape customization from the clipboard into this frame.
+Beware, this pastes a shallow copy and therefore the two frames will now be edited together.
+Use CTRL+Click here to paste a deep copy and decouple the frames."
+focus_mode = 0
+mouse_default_cursor_shape = 2
+icon = ExtResource("5_tdv8b")
+flat = true
+icon_alignment = 1
+
+[node name="DeleteButton" type="Button" parent="VBoxContainer/ActionsContainer" unique_id=1089399642]
+unique_name_in_owner = true
+texture_filter = 1
+texture_repeat = 1
+layout_mode = 2
+tooltip_text = "Delete the collision shape customization for this frame."
+focus_mode = 0
+mouse_default_cursor_shape = 2
+icon = ExtResource("3_bm3kb")
+flat = true
+icon_alignment = 1
+
+[connection signal="toggled" from="VBoxContainer/MarginContainer/SpriteButton" to="." method="_on_sprite_button_toggled"]
+[connection signal="pressed" from="VBoxContainer/ActionsContainer/CreateButton" to="." method="_on_create_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/ActionsContainer/EditButton" to="." method="_on_edit_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/ActionsContainer/CopyButton" to="." method="_on_copy_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/ActionsContainer/PasteButton" to="." method="_on_paste_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/ActionsContainer/DeleteButton" to="." method="_on_delete_button_pressed"]
