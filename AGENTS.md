@@ -38,7 +38,8 @@
 - 兵种：骑兵、盾兵、枪兵、弓兵、弩兵、投石车等攻城器具。
 - 防御建筑：城墙、箭塔、陷阱等。
 - DeepSeek 只是辅助出想法，Muse 为主、负责判断与落地；`docs/DeepSeek新设计-国王版.md` 里超出以上 Victor 原话的内容（威望、加冕仪式、刺客、王权值等）均为待确认提案，未经 Victor 点头不得当定版做。
-- 插件按 `docs/插件清单.md` 名称+版本装齐 16 个，克隆后若无 addons/ 先按清单装同版本再开工，不要换版本。
+- 插件按 `docs/插件清单.md` 名称+版本装齐 17 个，克隆后若无 addons/ 先按清单装同版本再开工，不要换版本。
+- 地形素材用 World Seed Free Edition（`assets/world_seed/`，16×16 图块放大 3 倍、一格 48 像素，免费商用、发布署名 Aleksandr Makarov）；兵种/建筑建模尺寸按 `docs/建模接入规范.md`，操作手感按 `docs/操作手感打磨.md`。
 
 ## 想法审核规矩（2026-12-16 Victor 定）
 - DeepSeek/队友可以提新想法，但**先经 Victor 的 Muse 审核，审核过了再问 Victor**，Victor 点头才做。
