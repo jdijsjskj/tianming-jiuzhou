@@ -22,3 +22,4 @@
 - 2026-12-16 装入 World Seed Free Edition v1.2.0.1（assets/world_seed，16x16手绘地形/森林/河流/模块化城墙，免费商用署名 Aleksandr Makarov）。
 - 2026-12-16 操作手感打磨（docs/操作手感打磨.md）。
 - 2026-12-16 建模接入规范（docs/建模接入规范.md）：按 World Seed 一格48像素定兵种/国王/建筑画布与帧数，AGENTS.md 插件数更正为17并记地形素材与规范出处。
+- 2026-12-16 建模美术插件与规范（docs/建模美术插件与规范.md）。
