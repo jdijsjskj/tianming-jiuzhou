@@ -1,0 +1,11 @@
+{
+  "version_code": 600,
+  "version_name": "6.0",
+  "pck_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v6.0/tianming-jiuzhou-update-v6.0.pck",
+  "pck_url_alt": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v6.0/tianming-jiuzhou-update-v6.0.pck",
+  "sha256": "7650310e65dd668d22b65a3175f3b6c3493be575d669ac70c7075347e19050e6",
+  "size": 13976192,
+  "notes": "v6.0完整包已上线热更新服务器；已装v6显示已是最新，下一版热更新将通过此通道下发",
+  "min_builtin_code": 600,
+  "godot": "4.8"
+}
