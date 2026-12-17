@@ -1,1 +1,11 @@
-{"version_code":700,"version_name":"7.0","pck_url":"https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v7.0/tianming-jiuzhou-update-v7.0.pck","pck_url_alt":"https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v7.0/tianming-jiuzhou-update-v7.0.pck","sha256":"d3177ea4ed17f911ec5d19da1c98715ebca4f262f7410f432b1e712952c861e2","size":15322776,"notes":"v7：AI建城墙环+多向陷阱、编队1-4同屏、素材图集化、圣地争夺曲、建筑图鉴","min_builtin_code":600,"godot":"4.8"}
+{
+  "version_code": 700,
+  "version_name": "7.0",
+  "pck_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v7.0/tianming-jiuzhou-update-v7.0.pck",
+  "pck_url_alt": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v7.0/tianming-jiuzhou-update-v7.0.pck",
+  "sha256": "d3177ea4ed17f911ec5d19da1c98715ebca4f262f7410f432b1e712952c861e2",
+  "size": 15322776,
+  "notes": "v7：AI建城墙环+多向陷阱、编队1-4同屏、素材图集化、圣地争夺曲、建筑图鉴",
+  "min_builtin_code": 600,
+  "godot": "4.8"
+}
