@@ -1,0 +1,17 @@
+{
+  "version_code": 1500,
+  "version_name": "15.0",
+  "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v15.0/tianming-jiuzhou-update-v15.0.pck",
+  "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v15.0/tianming-jiuzhou-update-v15.0.pck",
+  "pck_urls": [
+    "https://gitee.com/jdijsjskj/tianming-jiuzhou/releases/download/v15.0/tianming-jiuzhou-update-v15.0.pck",
+    "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v15.0/tianming-jiuzhou-update-v15.0.pck",
+    "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v15.0/tianming-jiuzhou-update-v15.0.pck",
+    "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v15.0/tianming-jiuzhou-update-v15.0.pck"
+  ],
+  "sha256": "c16dfbd332bbd849c80203ed0fd0f10b1ef9248830a70c753d565b0303613b3e",
+  "size": 16734280,
+  "notes": "v15：帧率守卫动态降级保60（特效/动画细节/快照率/迷雾/寻路预算自适应）、索敌错峰防尖峰、草丛判定缓存、小地图零分配、经济单遍统计",
+  "min_builtin_code": 1200,
+  "godot": "4.8"
+}
