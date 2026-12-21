@@ -1,19 +1,19 @@
 {
- "version_code": 1611,
- "version_name": "1.0.11",
- "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.11/tianming-jiuzhou-update-v1.0.11.pck",
- "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.11/tianming-jiuzhou-update-v1.0.11.pck",
+ "version_code": 1612,
+ "version_name": "1.0.12",
+ "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.12/tianming-jiuzhou-update-v1.0.12.pck",
+ "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.12/tianming-jiuzhou-update-v1.0.12.pck",
  "pck_urls": [
-  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.11/tianming-jiuzhou-update-v1.0.11.pck",
-  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.11/tianming-jiuzhou-update-v1.0.11.pck",
-  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.11/tianming-jiuzhou-update-v1.0.11.pck",
-  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.11/tianming-jiuzhou-update-v1.0.11.pck"
+  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.12/tianming-jiuzhou-update-v1.0.12.pck",
+  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.12/tianming-jiuzhou-update-v1.0.12.pck",
+  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.12/tianming-jiuzhou-update-v1.0.12.pck",
+  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.12/tianming-jiuzhou-update-v1.0.12.pck"
  ],
- "sha256": "f5ec71083bf54b3fa624aeb33796554a86cc92d78f910c29408dfdd5b6df621e",
- "size": 30568392,
- "notes": "v1.0.11：小地图外松手不再卡拖动态（旧版悬停滑过小地图误跳镜头）、世界拖框手指滑进小地图不再跳镜头误下令、建造预览/指令拖到按钮区松手明确提示预览未变/指令未发出（旧版静默停在边缘格易建错）、编队双击居中消费后失效三连点不反复抢镜头且空选长按有提示、集结点加地面圈更醒目且长虚线段数封顶选中建筑不掉帧",
+ "sha256": "20ae92d56d2b1108a0a4b23d23ca4ed99e61f45dfee8e7dff13f1a7b9e245cb2",
+ "size": 30570168,
+ "notes": "v1.0.12：长按训练/编队按钮拖出范围松手取消（旧版拖出拖回仍批量训练/误保存编队，无按下时刻误判长按批量）、双指抬起一指清惯性残留且拖完静止松手不甩镜头、选中建筑点自家单位/建筑处可设集结点（旧版被点选挡住抢走建筑选择）、镜头惯性撞地图边界清向外速度、小地图/编队/回基地跳镜头后不再残留惯性漂移",
  "min_builtin_code": 1200,
  "godot": "4.8",
- "pck_sha256": "f5ec71083bf54b3fa624aeb33796554a86cc92d78f910c29408dfdd5b6df621e",
- "pck_size": 30568392
+ "pck_sha256": "20ae92d56d2b1108a0a4b23d23ca4ed99e61f45dfee8e7dff13f1a7b9e245cb2",
+ "pck_size": 30570168
 }
