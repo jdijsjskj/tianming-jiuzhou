@@ -1,1 +1,17 @@
-{"version_code":1100,"version_name":"11.0","pck_url":"https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v11.0/tianming-jiuzhou-update-v11.0.pck","pck_url_alt":"https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v11.0/tianming-jiuzhou-update-v11.0.pck","pck_urls":["https://gitee.com/jdijsjskj/tianming-jiuzhou/releases/download/v11.0/tianming-jiuzhou-update-v11.0.pck","https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v11.0/tianming-jiuzhou-update-v11.0.pck","https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v11.0/tianming-jiuzhou-update-v11.0.pck","https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v11.0/tianming-jiuzhou-update-v11.0.pck"],"sha256":"49900ca19df534f3a40a5e93011f51bba8f0fe69e1f39cb390097de8485477f5","size":15366396,"notes":"v11：20分钟节奏+地图事件+圣地赏金+兵种特性+新科技+草丛隐蔽伏击+巡逻指令+手感快捷；v10可热更，旧包装完整包","min_builtin_code":1000,"godot":"4.8"}
+{
+  "version_code": 1300,
+  "version_name": "13.0",
+  "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v13.0/tianming-jiuzhou-update-v13.0.pck",
+  "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v13.0/tianming-jiuzhou-update-v13.0.pck",
+  "pck_urls": [
+    "https://gitee.com/jdijsjskj/tianming-jiuzhou/releases/download/v13.0/tianming-jiuzhou-update-v13.0.pck",
+    "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v13.0/tianming-jiuzhou-update-v13.0.pck",
+    "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v13.0/tianming-jiuzhou-update-v13.0.pck",
+    "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v13.0/tianming-jiuzhou-update-v13.0.pck"
+  ],
+  "sha256": "41e51b8209ee83273610d439ef21abc2242e29e1521ebb24917a7933b7ec4812",
+  "size": 16722216,
+  "notes": "v13：第二真人不再被AI操控（断线才接管/重连交还）、开局全槽1城堡+3民兵+国王、按键简化大键、去掉加速、节奏15分钟、多人快照优化防卡",
+  "min_builtin_code": 1200,
+  "godot": "4.8"
+}
