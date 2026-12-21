@@ -1,19 +1,17 @@
 {
- "version_code": 1605,
- "version_name": "1.0.5",
- "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.5/tianming-jiuzhou-update-v1.0.5.pck",
- "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.5/tianming-jiuzhou-update-v1.0.5.pck",
+ "version_code": 1606,
+ "version_name": "1.0.6",
+ "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.6/tianming-jiuzhou-update-v1.0.6.pck",
+ "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.6/tianming-jiuzhou-update-v1.0.6.pck",
  "pck_urls": [
-  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.5/tianming-jiuzhou-update-v1.0.5.pck",
-  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.5/tianming-jiuzhou-update-v1.0.5.pck",
-  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.5/tianming-jiuzhou-update-v1.0.5.pck",
-  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.5/tianming-jiuzhou-update-v1.0.5.pck"
+  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.6/tianming-jiuzhou-update-v1.0.6.pck",
+  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.6/tianming-jiuzhou-update-v1.0.6.pck",
+  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.6/tianming-jiuzhou-update-v1.0.6.pck",
+  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.6/tianming-jiuzhou-update-v1.0.6.pck"
  ],
- "sha256": "82247b62ca94efc928e52aa26f45c4bb11fa401815418c6759e7b4d57756e3fd",
- "size": 30536456,
- "notes": "v1.0.5：修索敌/移动/莫名乱走，画面提亮，移动目标旗标常显；后期决战三阶段（圣地收益/攻城/粮耗/AI大举决战）；武将C~S+五级+召唤池抽武将文官，开局武将+城堡+国王+3民兵+3民工，国王光环技能加强；我/队友/敌颜色圈+头顶名字；地图屏障增多，草地树林隐蔽队友可见敌不可见；打击/技能/召唤特效加强。",
+ "sha256": "04f50ec988f7af687c2d7b01e0b9b18023c5642a1fe2fd23cb7c7b6338b92fe0",
+ "size": 30561240,
+ "notes": "v1.0.6：战后结算面板；武将详情/加点/装备/技能/兵种/专属兵种；城堡详情与建造；国王+3民兵+1农民开局；建筑等级/城堡升级/科技树；攻城战；武将成长系统；军旗纹章。",
  "min_builtin_code": 1200,
- "godot": "4.8",
- "pck_sha256": "96415d354f99ec96167aabc21cd1d0508458b6faccd78ebecbcbe7be2db0e477",
- "pck_size": 30560552
+ "godot": "4.8"
 }
