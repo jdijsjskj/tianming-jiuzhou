@@ -1,19 +1,19 @@
 {
- "version_code": 1612,
- "version_name": "1.0.12",
- "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.12/tianming-jiuzhou-update-v1.0.12.pck",
- "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.12/tianming-jiuzhou-update-v1.0.12.pck",
+ "version_code": 1613,
+ "version_name": "1.0.13",
+ "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.13/tianming-jiuzhou-update-v1.0.13.pck",
+ "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.13/tianming-jiuzhou-update-v1.0.13.pck",
  "pck_urls": [
-  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.12/tianming-jiuzhou-update-v1.0.12.pck",
-  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.12/tianming-jiuzhou-update-v1.0.12.pck",
-  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.12/tianming-jiuzhou-update-v1.0.12.pck",
-  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.12/tianming-jiuzhou-update-v1.0.12.pck"
+  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.13/tianming-jiuzhou-update-v1.0.13.pck",
+  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.13/tianming-jiuzhou-update-v1.0.13.pck",
+  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.13/tianming-jiuzhou-update-v1.0.13.pck",
+  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.13/tianming-jiuzhou-update-v1.0.13.pck"
  ],
- "sha256": "20ae92d56d2b1108a0a4b23d23ca4ed99e61f45dfee8e7dff13f1a7b9e245cb2",
- "size": 30570168,
- "notes": "v1.0.12：长按训练/编队按钮拖出范围松手取消（旧版拖出拖回仍批量训练/误保存编队，无按下时刻误判长按批量）、双指抬起一指清惯性残留且拖完静止松手不甩镜头、选中建筑点自家单位/建筑处可设集结点（旧版被点选挡住抢走建筑选择）、镜头惯性撞地图边界清向外速度、小地图/编队/回基地跳镜头后不再残留惯性漂移",
+ "sha256": "6e8119a5b18601a440a20240a829b0271ad0cedb160fdb2a8f179450e51f64b2",
+ "size": 30571096,
+ "notes": "v1.0.13：滚轮缩放/暂停清镜头惯性（旧版缩放完/暂停后镜头照漂）、双指解除跟随国王停在镜头实际位置（旧版按国王坐标拽镜头跳变）、第一指按住HUD按钮时第二指点世界不再误下令、选中农民点自家满血建筑移动到建筑旁并明确反馈无需修理（在建建筑协助建造、受损修理优先）",
  "min_builtin_code": 1200,
  "godot": "4.8",
- "pck_sha256": "20ae92d56d2b1108a0a4b23d23ca4ed99e61f45dfee8e7dff13f1a7b9e245cb2",
- "pck_size": 30570168
+ "pck_sha256": "6e8119a5b18601a440a20240a829b0271ad0cedb160fdb2a8f179450e51f64b2",
+ "pck_size": 30571096
 }
