@@ -1,17 +1,17 @@
 {
-  "version_code": 1603,
-  "version_name": "1.0.3",
-  "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.3/tianming-jiuzhou-update-v1.0.3.pck",
-  "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.3/tianming-jiuzhou-update-v1.0.3.pck",
+  "version_code": 1604,
+  "version_name": "1.0.4",
+  "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.4/tianming-jiuzhou-update-v1.0.4.pck",
+  "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.4/tianming-jiuzhou-update-v1.0.4.pck",
   "pck_urls": [
-    "https://gitee.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.3/tianming-jiuzhou-update-v1.0.3.pck",
-    "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.3/tianming-jiuzhou-update-v1.0.3.pck",
-    "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.3/tianming-jiuzhou-update-v1.0.3.pck",
-    "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.3/tianming-jiuzhou-update-v1.0.3.pck"
+    "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.4/tianming-jiuzhou-update-v1.0.4.pck",
+    "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.4/tianming-jiuzhou-update-v1.0.4.pck",
+    "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.4/tianming-jiuzhou-update-v1.0.4.pck",
+    "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.4/tianming-jiuzhou-update-v1.0.4.pck"
   ],
-  "sha256": "da9e90122d302d7023e4d5861e074f0329bfc68e22a7d08bc56e2d999b26804c",
-  "size": 15113352,
-  "notes": "v1.0.3：燃系战鼓弦乐9首轮播；AI战术攻守判断/优势大举进攻/劣势骚扰偷袭/抢圣地/佯攻分兵；Beehave+SoundManager+RTSFormation插件真接入",
+  "sha256": "82247b62ca94efc928e52aa26f45c4bb11fa401815418c6759e7b4d57756e3fd",
+  "size": 30536456,
+  "notes": "热更新停滞修复1MB分片断点续传+实测源；联机走位缓冲插值不顿、拦截0,0命令；音乐换Kevin MacLeod燃系9首(CC BY 4.0)轮播；按钮/镜头手感优化",
   "min_builtin_code": 1200,
   "godot": "4.8"
 }
