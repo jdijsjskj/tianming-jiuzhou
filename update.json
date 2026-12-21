@@ -1,17 +1,19 @@
 {
- "version_code": 1606,
- "version_name": "1.0.6",
- "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.6/tianming-jiuzhou-update-v1.0.6.pck",
- "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.6/tianming-jiuzhou-update-v1.0.6.pck",
+ "version_code": 1607,
+ "version_name": "1.0.7",
+ "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.7/tianming-jiuzhou-update-v1.0.7.pck",
+ "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.7/tianming-jiuzhou-update-v1.0.7.pck",
  "pck_urls": [
-  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.6/tianming-jiuzhou-update-v1.0.6.pck",
-  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.6/tianming-jiuzhou-update-v1.0.6.pck",
-  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.6/tianming-jiuzhou-update-v1.0.6.pck",
-  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.6/tianming-jiuzhou-update-v1.0.6.pck"
+  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.7/tianming-jiuzhou-update-v1.0.7.pck",
+  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.7/tianming-jiuzhou-update-v1.0.7.pck",
+  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.7/tianming-jiuzhou-update-v1.0.7.pck",
+  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.7/tianming-jiuzhou-update-v1.0.7.pck"
  ],
- "sha256": "04f50ec988f7af687c2d7b01e0b9b18023c5642a1fe2fd23cb7c7b6338b92fe0",
- "size": 30561240,
- "notes": "v1.0.6：战后结算面板；武将详情/加点/装备/技能/兵种/专属兵种；城堡详情与建造；国王+3民兵+1农民开局；建筑等级/城堡升级/科技树；攻城战；武将成长系统；军旗纹章。",
+ "sha256": "3408c8e87aadf2c9494cb0ffce09db405d0ca1e3b5f4df3f9c6a3b259f8afb7a",
+ "size": 30562792,
+ "notes": "v1.0.7：客户端走位多快照缓冲插值（修走两步卡一下）、停下不外推走过头、追击后回命令点不吞令、敌军迷雾外不透视、客户端标记正常消失、小地图下令拖动不拽镜头",
  "min_builtin_code": 1200,
- "godot": "4.8"
+ "godot": "4.8",
+ "pck_sha256": "3408c8e87aadf2c9494cb0ffce09db405d0ca1e3b5f4df3f9c6a3b259f8afb7a",
+ "pck_size": 30562792
 }
