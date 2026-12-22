@@ -1,0 +1,24 @@
+{
+ "version_code": 1615,
+ "version_name": "1.0.15",
+ "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.15/tianming-jiuzhou-update-v1.0.15.pck",
+ "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.15/tianming-jiuzhou-update-v1.0.15.pck",
+ "pck_urls": [
+  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.15/tianming-jiuzhou-update-v1.0.15.pck",
+  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.15/tianming-jiuzhou-update-v1.0.15.pck",
+  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.15/tianming-jiuzhou-update-v1.0.15.pck",
+  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.15/tianming-jiuzhou-update-v1.0.15.pck"
+ ],
+ "sha256": "b440b9fc455ee39a03d4986462554e9ab88c7621bc92a1e04c5bf25a6f10464f",
+ "size": 30580824,
+ "notes": "v1.0.15：上架电脑版——Windows版（单文件exe）+网页版兼容电脑，键鼠适配：左键框选、右键下令、滚轮缩放、中键拖镜头、鼠标贴边滚屏、方向键平移、A攻移/S停止/H驻守/F跟随国王/空格跳国王/P暂停/Esc取消、1-4编队；与手机版同版本同内容可联机",
+ "min_builtin_code": 1200,
+ "godot": "4.8",
+ "pck_sha256": "b440b9fc455ee39a03d4986462554e9ab88c7621bc92a1e04c5bf25a6f10464f",
+ "pck_size": 30580824,
+ "apk_sha256": "9f94e06ba2e46f70bd7f7603c8e21e04596dc0f002f3c05afffac9df7ecdac6b",
+ "apk_size": 55969197,
+ "apk_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.15/tianming-jiuzhou-v1.0.15.apk",
+ "windows_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.15/tianming-jiuzhou-v1.0.15-windows.zip",
+ "web_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.15/tianming-jiuzhou-v1.0.15-web.zip"
+}
