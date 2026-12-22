@@ -1,19 +1,22 @@
 {
- "version_code": 1613,
- "version_name": "1.0.13",
- "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.13/tianming-jiuzhou-update-v1.0.13.pck",
- "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.13/tianming-jiuzhou-update-v1.0.13.pck",
+ "version_code": 1614,
+ "version_name": "1.0.14",
+ "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.14/tianming-jiuzhou-update-v1.0.14.pck",
+ "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.14/tianming-jiuzhou-update-v1.0.14.pck",
  "pck_urls": [
-  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.13/tianming-jiuzhou-update-v1.0.13.pck",
-  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.13/tianming-jiuzhou-update-v1.0.13.pck",
-  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.13/tianming-jiuzhou-update-v1.0.13.pck",
-  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.13/tianming-jiuzhou-update-v1.0.13.pck"
+  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.14/tianming-jiuzhou-update-v1.0.14.pck",
+  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.14/tianming-jiuzhou-update-v1.0.14.pck",
+  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.14/tianming-jiuzhou-update-v1.0.14.pck",
+  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.14/tianming-jiuzhou-update-v1.0.14.pck"
  ],
- "sha256": "6e8119a5b18601a440a20240a829b0271ad0cedb160fdb2a8f179450e51f64b2",
- "size": 30571096,
- "notes": "v1.0.13：滚轮缩放/暂停清镜头惯性（旧版缩放完/暂停后镜头照漂）、双指解除跟随国王停在镜头实际位置（旧版按国王坐标拽镜头跳变）、第一指按住HUD按钮时第二指点世界不再误下令、选中农民点自家满血建筑移动到建筑旁并明确反馈无需修理（在建建筑协助建造、受损修理优先）",
+ "sha256": "d8551a94d6d74e34138b2906c2479579d71784835d5155a3c8c45ff7fc986cf3",
+ "size": 30580216,
+ "notes": "v1.0.14：武将战术自主——玩家只下进攻/防守/强制撤退战略令，骚扰/重创/大举进攻由武将按可见战力与自身打法经Beehave行为树自主选择（每武将偏好不同）；强制撤退带兵一起撤、等小兵同行、停打不回头；防守自动巡逻摆阵，守圣地在圣地圈摆阵型",
  "min_builtin_code": 1200,
  "godot": "4.8",
- "pck_sha256": "6e8119a5b18601a440a20240a829b0271ad0cedb160fdb2a8f179450e51f64b2",
- "pck_size": 30571096
+ "pck_sha256": "d8551a94d6d74e34138b2906c2479579d71784835d5155a3c8c45ff7fc986cf3",
+ "pck_size": 30580216,
+ "apk_sha256": "acdccbea3cbe2713063da2f3580dc5e293d195b614a4cee5dc1432330b671850",
+ "apk_size": 55965101,
+ "apk_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.14/tianming-jiuzhou-v1.0.14.apk"
 }
