@@ -1,0 +1,26 @@
+{
+ "version_code": 1632,
+ "version_name": "1.0.32",
+ "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.32/tianming-jiuzhou-update-v1.0.32.pck",
+ "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.32/tianming-jiuzhou-update-v1.0.32.pck",
+ "pck_urls": [
+  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.32/tianming-jiuzhou-update-v1.0.32.pck",
+  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.32/tianming-jiuzhou-update-v1.0.32.pck",
+  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.32/tianming-jiuzhou-update-v1.0.32.pck",
+  "https://gh.ddlc.top/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.32/tianming-jiuzhou-update-v1.0.32.pck",
+  "https://ghproxy.vip/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.32/tianming-jiuzhou-update-v1.0.32.pck",
+  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.32/tianming-jiuzhou-update-v1.0.32.pck"
+ ],
+ "sha256": "672a4ec225563e1f28ef50a4d50f138b8e2bd8a4ba787246027b900982f8b656",
+ "size": 30654204,
+ "notes": "v1.0.32：新手教程（10步完整不太长，首次自动弹、可跳过、主菜单/游戏菜单重看）+玩家取名（主菜单输入自动保存，联机大厅/国王头顶/结算显示，联机同步名字）",
+ "min_builtin_code": 1200,
+ "godot": "4.8",
+ "apk_sha256": "23f35fd412d48c60e86ee1092011424ed37eeb22f7aef39a2c83fc63f50b84fc",
+ "apk_size": 56043647,
+ "apk_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.32/tianming-jiuzhou-v1.0.32.apk",
+ "windows_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.32/tianming-jiuzhou-v1.0.32-windows.zip",
+ "web_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.32/tianming-jiuzhou-v1.0.32-web.zip",
+ "pck_sha256": "672a4ec225563e1f28ef50a4d50f138b8e2bd8a4ba787246027b900982f8b656",
+ "pck_size": 30654204
+}
