@@ -1,0 +1,26 @@
+{
+ "version_code": 1629,
+ "version_name": "1.0.29",
+ "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.29/tianming-jiuzhou-update-v1.0.29.pck",
+ "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.29/tianming-jiuzhou-update-v1.0.29.pck",
+ "pck_urls": [
+  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.29/tianming-jiuzhou-update-v1.0.29.pck",
+  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.29/tianming-jiuzhou-update-v1.0.29.pck",
+  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.29/tianming-jiuzhou-update-v1.0.29.pck",
+  "https://gh.ddlc.top/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.29/tianming-jiuzhou-update-v1.0.29.pck",
+  "https://ghproxy.vip/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.29/tianming-jiuzhou-update-v1.0.29.pck",
+  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.29/tianming-jiuzhou-update-v1.0.29.pck"
+ ],
+ "sha256": "30382c79260abc2f66a5d0442537efb788e090c9a519a5acec754c9e602d2c82",
+ "size": 30643244,
+ "notes": "v1.0.29：第六轮打磨地图建模特效（林缘蘑菇圈、减速冰蓝标记、燃烧火舌标记）；更流畅不更卡（装饰静态一次绘制、状态特效走上限与屏外剔除）",
+ "min_builtin_code": 1200,
+ "godot": "4.8",
+ "apk_sha256": "130297bf182879552aaa9ab625743a45afb2ca7a9915b24cae97f367d09ec6e5",
+ "apk_size": 56031208,
+ "apk_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.29/tianming-jiuzhou-v1.0.29.apk",
+ "windows_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.29/tianming-jiuzhou-v1.0.29-windows.zip",
+ "web_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.29/tianming-jiuzhou-v1.0.29-web.zip",
+ "pck_sha256": "30382c79260abc2f66a5d0442537efb788e090c9a519a5acec754c9e602d2c82",
+ "pck_size": 30643244
+}
