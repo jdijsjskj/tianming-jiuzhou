@@ -1,0 +1,26 @@
+{
+ "version_code": 1621,
+ "version_name": "1.0.21",
+ "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.21/tianming-jiuzhou-update-v1.0.21.pck",
+ "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.21/tianming-jiuzhou-update-v1.0.21.pck",
+ "pck_urls": [
+  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.21/tianming-jiuzhou-update-v1.0.21.pck",
+  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.21/tianming-jiuzhou-update-v1.0.21.pck",
+  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.21/tianming-jiuzhou-update-v1.0.21.pck",
+  "https://gh.ddlc.top/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.21/tianming-jiuzhou-update-v1.0.21.pck",
+  "https://ghproxy.vip/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.21/tianming-jiuzhou-update-v1.0.21.pck",
+  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.21/tianming-jiuzhou-update-v1.0.21.pck"
+ ],
+ "sha256": "9dbc491a81d53b9c35e9c4d122faf461d03450a81c04288832d8d16426852d36",
+ "size": 30605704,
+ "notes": "v1.0.21：武将等小兵不先冲、玩家点哪里武将带兵去/打哪里到点防守；AI武将同样兵先上武将在后；AI更会发育（并行生产/动态采集/建筑科技优先级，不加数值作弊）",
+ "min_builtin_code": 1200,
+ "godot": "4.8",
+ "pck_sha256": "9dbc491a81d53b9c35e9c4d122faf461d03450a81c04288832d8d16426852d36",
+ "pck_size": 30605704,
+ "apk_sha256": "60a05ae3f3bde20b359ab72b128d57ae3abc2bf3267690fde7a2834a52a1b3d3",
+ "apk_size": 55993773,
+ "apk_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.21/tianming-jiuzhou-v1.0.21.apk",
+ "windows_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.21/tianming-jiuzhou-v1.0.21-windows.zip",
+ "web_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.21/tianming-jiuzhou-v1.0.21-web.zip"
+}
