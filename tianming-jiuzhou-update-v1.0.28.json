@@ -1,0 +1,26 @@
+{
+ "version_code": 1628,
+ "version_name": "1.0.28",
+ "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.28/tianming-jiuzhou-update-v1.0.28.pck",
+ "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.28/tianming-jiuzhou-update-v1.0.28.pck",
+ "pck_urls": [
+  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.28/tianming-jiuzhou-update-v1.0.28.pck",
+  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.28/tianming-jiuzhou-update-v1.0.28.pck",
+  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.28/tianming-jiuzhou-update-v1.0.28.pck",
+  "https://gh.ddlc.top/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.28/tianming-jiuzhou-update-v1.0.28.pck",
+  "https://ghproxy.vip/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.28/tianming-jiuzhou-update-v1.0.28.pck",
+  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.28/tianming-jiuzhou-update-v1.0.28.pck"
+ ],
+ "sha256": "313eab090bbd61b78f44a4309ffca8c52292d6bcb3166ec93f7fdee60c8e57a3",
+ "size": 30641692,
+ "notes": "v1.0.28：第五轮打磨地图建模特效（圣地四角石灯笼、道路车辙、绊索眩晕星环）；更流畅不更卡（装饰静态一次绘制、特效屏外剔除保留）",
+ "min_builtin_code": 1200,
+ "godot": "4.8",
+ "apk_sha256": "8aa8fa3d68dec2194d355eaa42ccfa0c5e9a155122dfcc2f577efbd701241935",
+ "apk_size": 56027112,
+ "apk_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.28/tianming-jiuzhou-v1.0.28.apk",
+ "windows_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.28/tianming-jiuzhou-v1.0.28-windows.zip",
+ "web_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.28/tianming-jiuzhou-v1.0.28-web.zip",
+ "pck_sha256": "313eab090bbd61b78f44a4309ffca8c52292d6bcb3166ec93f7fdee60c8e57a3",
+ "pck_size": 30641692
+}
