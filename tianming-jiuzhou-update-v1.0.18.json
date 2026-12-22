@@ -1,0 +1,26 @@
+{
+ "version_code": 1618,
+ "version_name": "1.0.18",
+ "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.18/tianming-jiuzhou-update-v1.0.18.pck",
+ "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.18/tianming-jiuzhou-update-v1.0.18.pck",
+ "pck_urls": [
+  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.18/tianming-jiuzhou-update-v1.0.18.pck",
+  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.18/tianming-jiuzhou-update-v1.0.18.pck",
+  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.18/tianming-jiuzhou-update-v1.0.18.pck",
+  "https://gh.ddlc.top/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.18/tianming-jiuzhou-update-v1.0.18.pck",
+  "https://ghproxy.vip/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.18/tianming-jiuzhou-update-v1.0.18.pck",
+  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.18/tianming-jiuzhou-update-v1.0.18.pck"
+ ],
+ "sha256": "d90a5b6727d2dedbd737021f409011abe6949ec01bd4a6d6c9871d9744d2106a",
+ "size": 30589464,
+ "notes": "v1.0.18：修复莫名胜利（多人/混战2-7号槽开局alive误标已淘汰，打掉一个敌人就误判胜，现全灭敌方联盟才判胜）；武将巡逻带兵巡逻、防守带兵防守，阵前大范围巡逻（左右翼约1900px跨度）并朝威胁方向布防，其余军队摆阵防守",
+ "min_builtin_code": 1200,
+ "godot": "4.8",
+ "pck_sha256": "d90a5b6727d2dedbd737021f409011abe6949ec01bd4a6d6c9871d9744d2106a",
+ "pck_size": 30589464,
+ "apk_sha256": "f1ba8489a343df3fcb69bf7929a8e21991015c9a920f4530f1f28cc3e9766744",
+ "apk_size": 55977389,
+ "apk_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.18/tianming-jiuzhou-v1.0.18.apk",
+ "windows_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.18/tianming-jiuzhou-v1.0.18-windows.zip",
+ "web_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.18/tianming-jiuzhou-v1.0.18-web.zip"
+}
