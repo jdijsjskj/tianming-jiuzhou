@@ -1,0 +1,26 @@
+{
+ "version_code": 1634,
+ "version_name": "1.0.34",
+ "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.34/tianming-jiuzhou-update-v1.0.34.pck",
+ "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.34/tianming-jiuzhou-update-v1.0.34.pck",
+ "pck_urls": [
+  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.34/tianming-jiuzhou-update-v1.0.34.pck",
+  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.34/tianming-jiuzhou-update-v1.0.34.pck",
+  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.34/tianming-jiuzhou-update-v1.0.34.pck",
+  "https://gh.ddlc.top/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.34/tianming-jiuzhou-update-v1.0.34.pck",
+  "https://ghproxy.vip/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.34/tianming-jiuzhou-update-v1.0.34.pck",
+  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.34/tianming-jiuzhou-update-v1.0.34.pck"
+ ],
+ "sha256": "44b171d0abb7a37c4850781f2bb9061c0c1f61cc3b233a9a97c011c1238e1b2d",
+ "size": 30655964,
+ "notes": "v1.0.34：操作更简单手感优化，点武将直接换选、建造点地图直接放、常用一键直达、少挤堵",
+ "min_builtin_code": 1200,
+ "godot": "4.8",
+ "apk_sha256": "e533699b38e90f6311279dc3d184a4d43c8c9db84afdbe828daa29497d0d76c8",
+ "apk_size": 56043647,
+ "apk_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.34/tianming-jiuzhou-v1.0.34.apk",
+ "windows_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.34/tianming-jiuzhou-v1.0.34-windows.zip",
+ "web_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.34/tianming-jiuzhou-v1.0.34-web.zip",
+ "pck_sha256": "44b171d0abb7a37c4850781f2bb9061c0c1f61cc3b233a9a97c011c1238e1b2d",
+ "pck_size": 30655964
+}
