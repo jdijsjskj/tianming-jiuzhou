@@ -1,0 +1,26 @@
+{
+ "version_code": 1623,
+ "version_name": "1.0.23",
+ "pck_url": "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.23/tianming-jiuzhou-update-v1.0.23.pck",
+ "pck_url_alt": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.23/tianming-jiuzhou-update-v1.0.23.pck",
+ "pck_urls": [
+  "https://gh-proxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.23/tianming-jiuzhou-update-v1.0.23.pck",
+  "https://ghproxy.com/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.23/tianming-jiuzhou-update-v1.0.23.pck",
+  "https://gh-proxy.org/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.23/tianming-jiuzhou-update-v1.0.23.pck",
+  "https://gh.ddlc.top/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.23/tianming-jiuzhou-update-v1.0.23.pck",
+  "https://ghproxy.vip/https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.23/tianming-jiuzhou-update-v1.0.23.pck",
+  "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.23/tianming-jiuzhou-update-v1.0.23.pck"
+ ],
+ "sha256": "a4199be0f2b4808d0732543e4c75a47d8149710b0222476a1f321e5439034d5b",
+ "size": 30607928,
+ "notes": "v1.0.23：将军果断进攻抢圣地不扭捏（骚扰降权/重创全军压上/集结最多等6秒）；AI疯狂进攻一边攒兵一边波次打不耗完、最后大举全压；全军出击改点地点；资源点无限农民后期自动复工资源照涨；陷阱触发半径扩大三型都带伤害效果；科技树逐项真生效并加强（扩军令直接+24人口）",
+ "min_builtin_code": 1200,
+ "godot": "4.8",
+ "pck_sha256": "a4199be0f2b4808d0732543e4c75a47d8149710b0222476a1f321e5439034d5b",
+ "pck_size": 30607928,
+ "apk_sha256": "10e241cf0be9379d61fbf9f98f1f8e40c95c6ed36a39d8fd27bea878130cdab0",
+ "apk_size": 55993773,
+ "apk_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.23/tianming-jiuzhou-v1.0.23.apk",
+ "windows_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.23/tianming-jiuzhou-v1.0.23-windows.zip",
+ "web_url": "https://github.com/jdijsjskj/tianming-jiuzhou/releases/download/v1.0.23/tianming-jiuzhou-v1.0.23-web.zip"
+}
